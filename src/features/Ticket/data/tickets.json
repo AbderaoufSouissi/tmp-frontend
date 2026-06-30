@@ -1,0 +1,848 @@
+[
+  {
+    "id": "TICKET-8782457",
+    "title": "Login page not rendering on mobile",
+    "description": "The login form overflows on viewports smaller than 360px wide.",
+    "status": "IN PROGRESS",
+    "priority": "HIGH",
+    "assignee": "alice@dev.com",
+    "createdAt": "2023-10-01"
+  },
+  {
+    "id": "TICKET-9824513",
+    "title": "Add dark mode support",
+    "description": "Implement a theme toggle that persists user preference in localStorage.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-07-12"
+  },
+  {
+    "id": "TICKET-3368712",
+    "title": "API rate limiting investigation",
+    "description": "Investigate 429 responses on the /api/search endpoint during peak hours.",
+    "status": "UNASSIGNED",
+    "priority": "URGENT",
+    "createdAt": "2026-07-12"
+  },
+  {
+    "id": "TICKET-5519034",
+    "title": "Update onboarding wizard",
+    "description": "Replace step 3 illustration with the new brand assets.",
+    "status": "IN REVIEW",
+    "priority": "LOW",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-07-12"
+  },
+  {
+    "id": "TICKET-4671238",
+    "title": "Database connection pool exhaustion",
+    "description": "Production DB pool maxes out under heavy load; needs connection leak fix.",
+    "status": "BLOCKED",
+    "priority": "URGENT",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-06-30"
+  },
+  {
+    "id": "TICKET-7890341",
+    "title": "Refactor notification service",
+    "description": "Split monolithic notification service into Email, SMS, and Push providers.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "createdAt": "2026-07-12"
+  },
+  {
+    "id": "TICKET-6128904",
+    "title": "Fix CSV export encoding",
+    "description": "Exported CSV files show garbled characters for non-ASCII names.",
+    "status": "DONE",
+    "priority": "HIGH",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-07-12"
+  },
+  {
+    "id": "TICKET-1000001",
+    "title": "Menu overlay not closing",
+    "description": "Clicking outside the mobile hamburger menu does not close the overlay.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-06-20"
+  },
+  {
+    "id": "TICKET-1000002",
+    "title": "Button alignment on Safari",
+    "description": "Primary CTA buttons are misaligned by 2px on Safari v16.",
+    "status": "IN PROGRESS",
+    "priority": "LOW",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-06-21"
+  },
+  {
+    "id": "TICKET-1000003",
+    "title": "Missing tooltips on charts",
+    "description": "Hovering over the analytics bar chart no longer displays data tooltips.",
+    "status": "UNASSIGNED",
+    "priority": "MEDIUM",
+    "createdAt": "2026-06-21"
+  },
+  {
+    "id": "TICKET-1000004",
+    "title": "Pagination skipping pages",
+    "description": "Clicking 'Next' on the user list sometimes skips a page entirely.",
+    "status": "IN REVIEW",
+    "priority": "HIGH",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-06-22"
+  },
+  {
+    "id": "TICKET-1000005",
+    "title": "Double submission on forms",
+    "description": "Users can click the submit button multiple times, causing duplicate entries.",
+    "status": "DONE",
+    "priority": "URGENT",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-06-22"
+  },
+  {
+    "id": "TICKET-1000006",
+    "title": "Broken image fallback",
+    "description": "Implement a default placeholder image when user avatars fail to load.",
+    "status": "TODO",
+    "priority": "LOW",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-06-23"
+  },
+  {
+    "id": "TICKET-1000007",
+    "title": "Typo in checkout flow",
+    "description": "Change 'Proceeed' to 'Proceed' on the final billing step.",
+    "status": "DONE",
+    "priority": "LOW",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-06-23"
+  },
+  {
+    "id": "TICKET-1000008",
+    "title": "Modal z-index issue",
+    "description": "The support chat widget floats on top of the confirmation modal.",
+    "status": "IN PROGRESS",
+    "priority": "MEDIUM",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-06-24"
+  },
+  {
+    "id": "TICKET-1000009",
+    "title": "Cache busting for CSS",
+    "description": "Ensure newly deployed stylesheets break client caches reliably.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "createdAt": "2026-06-24"
+  },
+  {
+    "id": "TICKET-1000010",
+    "title": "Invalid date format in tables",
+    "description": "Dates in the reports table show as NaN/NaN/NaN on Firefox.",
+    "status": "IN REVIEW",
+    "priority": "HIGH",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-06-25"
+  },
+  {
+    "id": "TICKET-1000011",
+    "title": "Add user avatar upload",
+    "description": "Allow users to upload and crop profile pictures from settings.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-06-25"
+  },
+  {
+    "id": "TICKET-1000012",
+    "title": "Implement skeleton loaders",
+    "description": "Replace basic spinners with skeleton UI for the dashboard dashboard.",
+    "status": "BLOCKED",
+    "priority": "LOW",
+    "createdAt": "2026-06-26"
+  },
+  {
+    "id": "TICKET-1000013",
+    "title": "Integrate Stripe Elements",
+    "description": "Migrate from legacy Stripe checkout to custom Stripe Elements UI.",
+    "status": "IN PROGRESS",
+    "priority": "HIGH",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-06-26"
+  },
+  {
+    "id": "TICKET-1000014",
+    "title": "Add drag-and-drop to lists",
+    "description": "Allow users to reorder their priority lists using drag-and-drop.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "createdAt": "2026-06-27"
+  },
+  {
+    "id": "TICKET-1000015",
+    "title": "Internationalization (i18n) setup",
+    "description": "Integrate react-i18next and extract strings for the home page.",
+    "status": "IN REVIEW",
+    "priority": "HIGH",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-06-27"
+  },
+  {
+    "id": "TICKET-1000016",
+    "title": "Create reusable tooltip component",
+    "description": "Consolidate 3 different tooltip implementations into one shared component.",
+    "status": "DONE",
+    "priority": "LOW",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-06-28"
+  },
+  {
+    "id": "TICKET-1000017",
+    "title": "Add keyboard shortcuts",
+    "description": "Implement CMD+K menu for quick navigation across the admin panel.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-06-28"
+  },
+  {
+    "id": "TICKET-1000018",
+    "title": "Websocket integration for chat",
+    "description": "Convert polling-based chat system to use native WebSockets.",
+    "status": "IN PROGRESS",
+    "priority": "URGENT",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-06-29"
+  },
+  {
+    "id": "TICKET-1000019",
+    "title": "Redesign dashboard layout",
+    "description": "Update the main dashboard grid to match the new Figma files.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "createdAt": "2026-06-29"
+  },
+  {
+    "id": "TICKET-1000020",
+    "title": "Migrate to Tailwind CSS",
+    "description": "Phase 1: Convert typography and color variables to Tailwind config.",
+    "status": "UNASSIGNED",
+    "priority": "LOW",
+    "createdAt": "2026-06-30"
+  },
+  {
+    "id": "TICKET-1000021",
+    "title": "Null pointer in billing",
+    "description": "Backend crashes when evaluating discounts for accounts with no history.",
+    "status": "DONE",
+    "priority": "URGENT",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-06-30"
+  },
+  {
+    "id": "TICKET-1000022",
+    "title": "Slow query on user dashboard",
+    "description": "The GET /users endpoint takes >2s for tenants with >10k users.",
+    "status": "IN PROGRESS",
+    "priority": "HIGH",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-07-01"
+  },
+  {
+    "id": "TICKET-1000023",
+    "title": "Race condition in inventory",
+    "description": "Concurrent requests can oversell products if stock is exactly 1.",
+    "status": "BLOCKED",
+    "priority": "URGENT",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-07-01"
+  },
+  {
+    "id": "TICKET-1000024",
+    "title": "JWT token expiration not handled",
+    "description": "Clients are not receiving the correct 401 payload when tokens expire.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "createdAt": "2026-07-02"
+  },
+  {
+    "id": "TICKET-1000025",
+    "title": "OOM on report generation",
+    "description": "Node process runs out of memory when generating annual PDF reports.",
+    "status": "IN REVIEW",
+    "priority": "HIGH",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-07-02"
+  },
+  {
+    "id": "TICKET-1000026",
+    "title": "500 error on malformed JSON",
+    "description": "API returns a stack trace instead of 400 Bad Request for bad JSON bodies.",
+    "status": "TODO",
+    "priority": "LOW",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-07-03"
+  },
+  {
+    "id": "TICKET-1000027",
+    "title": "Missing indexes on orders table",
+    "description": "Add a composite index on (tenant_id, status) to speed up filtering.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-07-03"
+  },
+  {
+    "id": "TICKET-1000028",
+    "title": "Timezone offset bug",
+    "description": "Scheduled jobs are executing 1 hour early due to DST issues.",
+    "status": "IN PROGRESS",
+    "priority": "HIGH",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-07-04"
+  },
+  {
+    "id": "TICKET-1000029",
+    "title": "Duplicate webhooks sent",
+    "description": "Retry logic is firing even when external servers return 200 OK.",
+    "status": "UNASSIGNED",
+    "priority": "MEDIUM",
+    "createdAt": "2026-07-04"
+  },
+  {
+    "id": "TICKET-1000030",
+    "title": "Redis cache eviction failure",
+    "description": "User sessions are not being cleared from Redis upon password reset.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-07-05"
+  },
+  {
+    "id": "TICKET-1000031",
+    "title": "Add password reset endpoint",
+    "description": "Create a secure, token-based endpoint for forgotten passwords.",
+    "status": "DONE",
+    "priority": "HIGH",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-07-05"
+  },
+  {
+    "id": "TICKET-1000032",
+    "title": "Implement 2FA",
+    "description": "Add support for TOTP-based Two-Factor Authentication via Authenticator apps.",
+    "status": "IN PROGRESS",
+    "priority": "HIGH",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-07-06"
+  },
+  {
+    "id": "TICKET-1000033",
+    "title": "Create REST API for partners",
+    "description": "Expose limited product inventory endpoints with static API keys.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "createdAt": "2026-07-06"
+  },
+  {
+    "id": "TICKET-1000034",
+    "title": "Set up GraphQL server",
+    "description": "Initial Apollo server setup for the new frontend architecture.",
+    "status": "BLOCKED",
+    "priority": "MEDIUM",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-07-07"
+  },
+  {
+    "id": "TICKET-1000035",
+    "title": "Add export to PDF",
+    "description": "Allow users to download their monthly invoices as PDF files.",
+    "status": "IN REVIEW",
+    "priority": "LOW",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-07-07"
+  },
+  {
+    "id": "TICKET-1000036",
+    "title": "Implement RBAC",
+    "description": "Migrate from simple admin flags to Role-Based Access Control.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-07-08"
+  },
+  {
+    "id": "TICKET-1000037",
+    "title": "Add audit logging",
+    "description": "Log all mutations to sensitive database tables to an append-only log.",
+    "status": "UNASSIGNED",
+    "priority": "MEDIUM",
+    "createdAt": "2026-07-08"
+  },
+  {
+    "id": "TICKET-1000038",
+    "title": "Webhook subscription system",
+    "description": "Allow users to register custom URLs to listen for event triggers.",
+    "status": "TODO",
+    "priority": "LOW",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-07-09"
+  },
+  {
+    "id": "TICKET-1000039",
+    "title": "Integrate SendGrid API",
+    "description": "Move away from raw SMTP and use SendGrid's Node SDK for emails.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-07-09"
+  },
+  {
+    "id": "TICKET-1000040",
+    "title": "S3 bucket integration",
+    "description": "Allow direct-to-S3 uploads for large media files to save API bandwidth.",
+    "status": "IN PROGRESS",
+    "priority": "HIGH",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-07-10"
+  },
+  {
+    "id": "TICKET-1000041",
+    "title": "Upgrade Postgres to v15",
+    "description": "Plan zero-downtime migration to PostgreSQL 15 for primary cluster.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "createdAt": "2026-07-10"
+  },
+  {
+    "id": "TICKET-1000042",
+    "title": "Setup CI/CD for staging",
+    "description": "Automate staging deployments on merges to the 'develop' branch.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-07-11"
+  },
+  {
+    "id": "TICKET-1000043",
+    "title": "Add Datadog APM tracing",
+    "description": "Instrument the Node.js backend to send APM traces to Datadog.",
+    "status": "IN REVIEW",
+    "priority": "LOW",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-07-11"
+  },
+  {
+    "id": "TICKET-1000044",
+    "title": "Configure Auto-scaling",
+    "description": "Scale ECS instances based on CPU utilization and queue length.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-07-12"
+  },
+  {
+    "id": "TICKET-1000045",
+    "title": "Rotate AWS IAM keys",
+    "description": "Quarterly security requirement: rotate all service account credentials.",
+    "status": "UNASSIGNED",
+    "priority": "URGENT",
+    "createdAt": "2026-07-12"
+  },
+  {
+    "id": "TICKET-1000046",
+    "title": "Dockerize worker service",
+    "description": "Create a minimal Alpine-based Dockerfile for the background worker.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-07-13"
+  },
+  {
+    "id": "TICKET-1000047",
+    "title": "Set up K8s health checks",
+    "description": "Add liveness and readiness probes to all Kubernetes deployments.",
+    "status": "IN PROGRESS",
+    "priority": "HIGH",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-07-13"
+  },
+  {
+    "id": "TICKET-1000048",
+    "title": "Nginx reverse proxy config",
+    "description": "Update Nginx configs to support HTTP/3 and drop TLS 1.1.",
+    "status": "TODO",
+    "priority": "LOW",
+    "createdAt": "2026-07-14"
+  },
+  {
+    "id": "TICKET-1000049",
+    "title": "SSL certificate renewal script",
+    "description": "Fix the cron job that automatically renews Let's Encrypt certificates.",
+    "status": "IN REVIEW",
+    "priority": "URGENT",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-07-14"
+  },
+  {
+    "id": "TICKET-1000050",
+    "title": "Cloudflare WAF rules update",
+    "description": "Implement custom WAF rules to block recent scraping bots.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-07-15"
+  },
+  {
+    "id": "TICKET-1000051",
+    "title": "React Native upgrade",
+    "description": "Upgrade the mobile app container to React Native 0.73.",
+    "status": "BLOCKED",
+    "priority": "HIGH",
+    "createdAt": "2026-07-15"
+  },
+  {
+    "id": "TICKET-1000052",
+    "title": "Push notifications on iOS",
+    "description": "Configure APNs certificates and setup iOS notification handlers.",
+    "status": "IN PROGRESS",
+    "priority": "HIGH",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-07-16"
+  },
+  {
+    "id": "TICKET-1000053",
+    "title": "Android deep linking",
+    "description": "Ensure marketing links open directly inside the Android application.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-07-16"
+  },
+  {
+    "id": "TICKET-1000054",
+    "title": "App store metadata update",
+    "description": "Upload new screenshots and updated descriptions for the v2 release.",
+    "status": "DONE",
+    "priority": "LOW",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-07-17"
+  },
+  {
+    "id": "TICKET-1000055",
+    "title": "Offline mode support",
+    "description": "Cache recent list views in SQLite so the app works without network.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "createdAt": "2026-07-17"
+  },
+  {
+    "id": "TICKET-1000056",
+    "title": "Biometric login",
+    "description": "Integrate FaceID/TouchID for faster mobile app authentication.",
+    "status": "IN REVIEW",
+    "priority": "MEDIUM",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-07-18"
+  },
+  {
+    "id": "TICKET-1000057",
+    "title": "Crashlytics integration",
+    "description": "Add Firebase Crashlytics to monitor mobile app fatal errors.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-07-18"
+  },
+  {
+    "id": "TICKET-1000058",
+    "title": "Camera permissions handling",
+    "description": "Gracefully handle cases where users deny camera access for uploads.",
+    "status": "TODO",
+    "priority": "LOW",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-07-19"
+  },
+  {
+    "id": "TICKET-1000059",
+    "title": "Infinite scroll on feed",
+    "description": "Replace pagination with infinite scrolling on the mobile feed view.",
+    "status": "IN PROGRESS",
+    "priority": "MEDIUM",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-07-19"
+  },
+  {
+    "id": "TICKET-1000060",
+    "title": "Tablet layout adjustments",
+    "description": "Fix stretching issues when the app is viewed on iPad Pro.",
+    "status": "UNASSIGNED",
+    "priority": "LOW",
+    "createdAt": "2026-07-20"
+  },
+  {
+    "id": "TICKET-1000061",
+    "title": "E2E tests for checkout",
+    "description": "Write Cypress tests covering the complete guest checkout flow.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-07-20"
+  },
+  {
+    "id": "TICKET-1000062",
+    "title": "Unit tests for utils",
+    "description": "Achieve 90% test coverage on all files in the /src/utils directory.",
+    "status": "IN PROGRESS",
+    "priority": "LOW",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-07-21"
+  },
+  {
+    "id": "TICKET-1000063",
+    "title": "Load testing with Locust",
+    "description": "Simulate 5,000 concurrent users to identify API bottlenecks.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "createdAt": "2026-07-21"
+  },
+  {
+    "id": "TICKET-1000064",
+    "title": "Fix flaky Cypress tests",
+    "description": "The authentication spec fails 10% of the time in CI due to timeouts.",
+    "status": "IN REVIEW",
+    "priority": "HIGH",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-07-22"
+  },
+  {
+    "id": "TICKET-1000065",
+    "title": "Test coverage reporting",
+    "description": "Integrate Codecov into GitHub Actions to block PRs dropping coverage.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-07-22"
+  },
+  {
+    "id": "TICKET-1000066",
+    "title": "Visual regression testing",
+    "description": "Set up Percy to catch unintended CSS changes on component libraries.",
+    "status": "TODO",
+    "priority": "LOW",
+    "createdAt": "2026-07-23"
+  },
+  {
+    "id": "TICKET-1000067",
+    "title": "Accessibility (a11y) audit",
+    "description": "Run lighthouse tests and fix contrast and aria-label violations.",
+    "status": "IN PROGRESS",
+    "priority": "MEDIUM",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-07-23"
+  },
+  {
+    "id": "TICKET-1000068",
+    "title": "API fuzz testing",
+    "description": "Implement simple fuzzing to ensure unexpected inputs do not crash the API.",
+    "status": "UNASSIGNED",
+    "priority": "LOW",
+    "createdAt": "2026-07-24"
+  },
+  {
+    "id": "TICKET-1000069",
+    "title": "Mobile device farm setup",
+    "description": "Configure AWS Device Farm to test Android builds on real devices.",
+    "status": "BLOCKED",
+    "priority": "MEDIUM",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-07-24"
+  },
+  {
+    "id": "TICKET-1000070",
+    "title": "Jest migration",
+    "description": "Migrate legacy Mocha/Chai test suites to Jest for consistency.",
+    "status": "TODO",
+    "priority": "LOW",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-07-25"
+  },
+  {
+    "id": "TICKET-1000071",
+    "title": "GDPR data deletion script",
+    "description": "Create a secure utility to permanently wipe user data upon request.",
+    "status": "IN PROGRESS",
+    "priority": "URGENT",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-07-25"
+  },
+  {
+    "id": "TICKET-1000072",
+    "title": "Penetration test remediation",
+    "description": "Fix 3 medium-severity vulnerabilities identified in the Q2 pen test.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "createdAt": "2026-07-26"
+  },
+  {
+    "id": "TICKET-1000073",
+    "title": "Sanitize user inputs",
+    "description": "Ensure all markdown inputs are strictly sanitized to prevent XSS.",
+    "status": "DONE",
+    "priority": "URGENT",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-07-26"
+  },
+  {
+    "id": "TICKET-1000074",
+    "title": "Update vulnerable npm packages",
+    "description": "Resolve critical Dependabot alerts for the frontend repository.",
+    "status": "IN REVIEW",
+    "priority": "HIGH",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-07-27"
+  },
+  {
+    "id": "TICKET-1000075",
+    "title": "Rate limit login attempts",
+    "description": "Prevent brute-force attacks by limiting logins to 5 attempts per minute.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-07-27"
+  },
+  {
+    "id": "TICKET-1000076",
+    "title": "Implement CSP headers",
+    "description": "Add strict Content Security Policy headers to web server responses.",
+    "status": "UNASSIGNED",
+    "priority": "MEDIUM",
+    "createdAt": "2026-07-28"
+  },
+  {
+    "id": "TICKET-1000077",
+    "title": "Encrypt PII at rest",
+    "description": "Use application-level encryption for sensitive columns like SSN/Phone.",
+    "status": "TODO",
+    "priority": "URGENT",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-07-28"
+  },
+  {
+    "id": "TICKET-1000078",
+    "title": "Secret scanning in GitHub",
+    "description": "Enable pre-commit hooks and repo-level scanning to prevent leaked keys.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-07-29"
+  },
+  {
+    "id": "TICKET-1000079",
+    "title": "SOC2 compliance report",
+    "description": "Gather automated system evidence required by external auditors.",
+    "status": "IN PROGRESS",
+    "priority": "HIGH",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-07-29"
+  },
+  {
+    "id": "TICKET-1000080",
+    "title": "CORS policy restriction",
+    "description": "Remove wildcard origins from API CORS config and whitelist specific domains.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "createdAt": "2026-07-30"
+  },
+  {
+    "id": "TICKET-1000081",
+    "title": "Update Terms of Service link",
+    "description": "The footer link to the TOS points to a 404 page.",
+    "status": "DONE",
+    "priority": "LOW",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-07-30"
+  },
+  {
+    "id": "TICKET-1000082",
+    "title": "Add promo code logic",
+    "description": "Allow users to enter seasonal discount codes at checkout.",
+    "status": "IN PROGRESS",
+    "priority": "MEDIUM",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-07-31"
+  },
+  {
+    "id": "TICKET-1000083",
+    "title": "A/B testing setup",
+    "description": "Integrate PostHog to run an A/B test on the new pricing page.",
+    "status": "TODO",
+    "priority": "LOW",
+    "createdAt": "2026-07-31"
+  },
+  {
+    "id": "TICKET-1000084",
+    "title": "Track user retention events",
+    "description": "Fire custom analytics events when users log in for 3 consecutive days.",
+    "status": "IN REVIEW",
+    "priority": "MEDIUM",
+    "assignee": "dave@dev.com",
+    "createdAt": "2026-08-01"
+  },
+  {
+    "id": "TICKET-1000085",
+    "title": "Referral program backend",
+    "description": "Generate unique referral links and award credits for successful signups.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "assignee": "alice@dev.com",
+    "createdAt": "2026-08-01"
+  },
+  {
+    "id": "TICKET-1000086",
+    "title": "Gamification badges",
+    "description": "Design and implement DB schema for user achievement badges.",
+    "status": "UNASSIGNED",
+    "priority": "LOW",
+    "createdAt": "2026-08-02"
+  },
+  {
+    "id": "TICKET-1000087",
+    "title": "Abandoned cart emails",
+    "description": "Trigger an automated email if a user leaves items in cart for >24h.",
+    "status": "IN PROGRESS",
+    "priority": "MEDIUM",
+    "assignee": "bob@dev.com",
+    "createdAt": "2026-08-02"
+  },
+  {
+    "id": "TICKET-1000088",
+    "title": "Help center integration",
+    "description": "Embed the Zendesk help widget into the main dashboard view.",
+    "status": "TODO",
+    "priority": "LOW",
+    "assignee": "carol@dev.com",
+    "createdAt": "2026-08-03"
+  },
+  {
+    "id": "TICKET-1000089",
+    "title": "Deprecate v1 API",
+    "description": "Add deprecation warning headers to all v1 API responses.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "assignee": "eve@dev.com",
+    "createdAt": "2026-08-03"
+  },
+  {
+    "id": "TICKET-1000090",
+    "title": "Easter egg implementation",
+    "description": "Add a hidden confetti animation when clicking the logo 10 times.",
+    "status": "TODO",
+    "priority": "LOW",
+    "createdAt": "2026-08-04"
+  }
+]
